@@ -18,7 +18,7 @@ Não edite `src/data/matriz.json` à mão: ele é gerado a partir do PPC, e o sc
 
 ## Rodar no computador
 
-Requer Node.js 22.22.3 ou mais recente.
+Requer Node.js 22.23.4 ou mais recente.
 
 ```bash
 npm ci
