@@ -3,7 +3,7 @@
 site:
   name: Ciência de Dados UFAPE
   site: 'https://ufape.github.io'
-  base: '/bcd-site'
+  base: '/bcd'
   trailingSlash: true
 
 metadata:
