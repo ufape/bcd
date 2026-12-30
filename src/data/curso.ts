@@ -7,9 +7,10 @@ export const curso = {
   cargaHoraria: 3200,
   endereco: 'Avenida Bom Pastor, s/n.º, Boa Vista, Garanhuns/PE',
   mapa: 'https://www.openstreetmap.org/?mlat=-8.9074933&mlon=-36.4943927#map=16/-8.9075/-36.4944',
-  // Preencha quando existirem. Enquanto estiverem vazios, o site não mostra nada no lugar.
+  // Contato provisório; trocar pelo e-mail institucional do curso quando existir.
+  email: 'sergio.mendonca@ufape.edu.br',
+  // Preencha depois da portaria. Enquanto estiver vazio, o Contato mostra "Dúvidas sobre o curso".
   coordenador: '',
-  emailCoordenacao: '',
 };
 
 export const links = {

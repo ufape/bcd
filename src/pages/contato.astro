@@ -20,12 +20,12 @@ const setores = [
 <PageLayout titulo="Contato" resumo="Com quem falar sobre cada assunto e como chegar ao campus, em Garanhuns.">
   <section class="secao moldura">
     {
-      curso.emailCoordenacao && (
+      curso.email && (
         <div class="prosa mb-12">
-          <h2>Coordenação do curso</h2>
+          <h2>{curso.coordenador ? 'Coordenação do curso' : 'Dúvidas sobre o curso'}</h2>
           {curso.coordenador && <p>{curso.coordenador}</p>}
           <p>
-            <a href={`mailto:${curso.emailCoordenacao}`}>{curso.emailCoordenacao}</a>
+            <a href={`mailto:${curso.email}`}>{curso.email}</a>
           </p>
         </div>
       )
