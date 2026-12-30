@@ -55,4 +55,4 @@ O endereço (`usuario.github.io/repositorio` ou domínio próprio) é detectado 
 
 ## Marca e fontes
 
-As cores, o logotipo e o brasão seguem o [Memorial Descritivo da UFAPE](https://ufape.edu.br/logomarca). A pesquisa que orientou o conteúdo e as pendências estão em [`docs/`](docs/). A licença MIT cobre o código do template, não a marca da UFAPE nem os textos do site.
+As cores, o logotipo e o brasão seguem o [Memorial Descritivo da UFAPE](https://ufape.edu.br/logomarca). A pesquisa que orientou o conteúdo está em [`docs/`](docs/). A licença MIT cobre o código do template, não a marca da UFAPE nem os textos do site.
