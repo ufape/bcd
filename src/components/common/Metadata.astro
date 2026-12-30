@@ -1,0 +1,37 @@
+---
+import { SEO } from 'astro-seo';
+import { getImage } from 'astro:assets';
+import { SITE, METADATA } from 'astrowind:config';
+import type { MetaData } from '~/types';
+import { getCanonical } from '~/utils/permalinks';
+import capa from '~/assets/images/capa-social.png';
+
+export type Props = MetaData;
+
+const {
+  title = METADATA?.title?.default || '',
+  description = METADATA?.description,
+  ignoreTitleTemplate = false,
+  robots,
+  type = 'website',
+} = Astro.props;
+
+const url = getCanonical(Astro.url.pathname);
+const imagem = await getImage({ src: capa, width: 1200, height: 630, format: 'jpg' });
+const image = getCanonical(imagem.src);
+---
+
+<SEO
+  title={title}
+  titleTemplate={ignoreTitleTemplate ? '%s' : METADATA?.title?.template}
+  description={description}
+  canonical={url}
+  noindex={robots?.index === false}
+  nofollow={robots?.follow === false}
+  openGraph={{
+    basic: { title, type, image, url },
+    optional: { description, locale: 'pt_BR', siteName: SITE.name },
+    image: { url: image, width: 1200, height: 630, alt: 'Bacharelado em Ciência de Dados da UFAPE' },
+  }}
+  twitter={{ card: 'summary_large_image' }}
+/>

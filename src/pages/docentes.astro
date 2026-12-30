@@ -1,0 +1,73 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { docentes } from '~/data/docentes';
+import { links } from '~/data/curso';
+
+const projetos = [
+  {
+    titulo: 'Combate à lavagem de dinheiro',
+    texto: 'Inteligência artificial para apoiar órgãos públicos de fiscalização e investigação.',
+  },
+  {
+    titulo: 'Visão computacional e mobilidade',
+    texto: 'Reconhecimento automático de placas e rastreamento preditivo de veículos.',
+  },
+  {
+    titulo: 'Batom Inteligente',
+    texto:
+      'Robô que aplica cosméticos, voltado à acessibilidade. O desenvolvimento e a patente têm parceria com o grupo O Boticário.',
+  },
+];
+---
+
+<PageLayout
+  titulo="Docentes"
+  resumo="Professores da UFAPE que pesquisam e ensinam ciência de dados, inteligência artificial, banco de dados e estatística."
+>
+  <section class="secao moldura">
+    <h2>Quem está na origem do curso</h2>
+    <p class="mt-4 max-w-[65ch]">
+      O projeto pedagógico destaca a atuação destes dez docentes. O corpo docente vai crescer com as vagas concedidas
+      pelo Programa Universidades Transformadoras.
+    </p>
+    <ul class="mt-10 grid gap-x-14 md:grid-cols-2">
+      {
+        docentes.map(({ nome, area, lattes, comissao }) => (
+          <li class="border-linha border-t py-5">
+            <h3 class="text-lg">{nome}</h3>
+            {area && <p>{area}</p>}
+            {comissao && <p class="text-suave text-base">Integrou o grupo inicial de criação do curso</p>}
+            {lattes && (
+              <a
+                class="elo inline-flex min-h-9 items-center text-base"
+                href={`http://lattes.cnpq.br/${lattes}`}
+                aria-label={`Currículo Lattes de ${nome}`}
+              >
+                Currículo Lattes
+              </a>
+            )}
+          </li>
+        ))
+      }
+    </ul>
+    <p class="text-suave mt-8 max-w-[65ch] text-base">
+      As áreas são as informadas na <a class="elo" href={links.computacao}>página do curso de Ciência da Computação</a>.
+    </p>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura">
+      <h2>Pesquisa que virou aplicação</h2>
+      <dl class="mt-8">
+        {
+          projetos.map(({ titulo, texto }) => (
+            <div class="border-linha grid gap-x-8 border-t py-5 md:grid-cols-[20rem_1fr]">
+              <dt class="text-ardosia text-lg font-bold">{titulo}</dt>
+              <dd class="max-w-[60ch]">{texto}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+</PageLayout>

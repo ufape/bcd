@@ -1,0 +1,78 @@
+---
+import { Image } from 'astro:assets';
+import PageLayout from '~/layouts/PageLayout.astro';
+import mapa from '~/assets/images/mapa-cidade.png';
+import { curso } from '~/data/curso';
+
+const setores = [
+  {
+    nome: 'Pró-Reitoria de Ensino e Graduação (PREG)',
+    para: 'normas e assuntos da graduação',
+    email: 'preg@ufape.edu.br',
+  },
+  { nome: 'Registro e Controle Acadêmico (DRCA)', para: 'matrícula e documentos', email: 'drca@ufape.edu.br' },
+  { nome: 'Assistência Estudantil (PRAE)', para: 'auxílios e moradia', email: 'prae@ufape.edu.br' },
+  { nome: 'Acessibilidade (DACES)', para: 'apoio a estudantes com deficiência', email: 'acessibilidade@ufape.edu.br' },
+  { nome: 'Ouvidoria', para: 'reclamações, denúncias e sugestões', email: 'ouvidoria@ufape.edu.br' },
+];
+---
+
+<PageLayout titulo="Contato" resumo="Com quem falar sobre cada assunto e como chegar ao campus, em Garanhuns.">
+  <section class="secao moldura">
+    {
+      curso.emailCoordenacao && (
+        <div class="prosa mb-12">
+          <h2>Coordenação do curso</h2>
+          {curso.coordenador && <p>{curso.coordenador}</p>}
+          <p>
+            <a href={`mailto:${curso.emailCoordenacao}`}>{curso.emailCoordenacao}</a>
+          </p>
+        </div>
+      )
+    }
+    <h2>Setores da UFAPE</h2>
+    <ul class="mt-8">
+      {
+        setores.map(({ nome, para, email }) => (
+          <li class="border-linha grid items-baseline gap-x-8 border-t py-4 md:grid-cols-[1.4fr_1.1fr_16rem]">
+            <strong class="text-ardosia">{nome}</strong>
+            <span class="first-letter:uppercase">{para}</span>
+            <a class="elo inline-flex min-h-9 items-center" href={`mailto:${email}`}>
+              {email}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
+      <div class="prosa">
+        <h2>Como chegar</h2>
+        <address class="text-lg not-italic">{curso.endereco}</address>
+        <p>
+          O campus fica na zona sul da cidade, a 2,4 km do centro e a 3,8 km da rodoviária. A entrada é pela Avenida Bom
+          Pastor.
+        </p>
+        <p>
+          Do Recife, são cerca de 230 km pela BR-232 até São Caetano e depois pela BR-423. De Caruaru, são cerca de 103
+          km. De Maceió, cerca de 164 km, com o trecho final pela BR-424. De Arcoverde, cerca de 93 km pela BR-424.
+        </p>
+        <p><a href={curso.mapa}>Abrir a localização no OpenStreetMap</a></p>
+      </div>
+      <figure>
+        <Image
+          src={mapa}
+          alt="Mapa de Garanhuns com o caminho da rodoviária e do centro até a sede da UFAPE, no sul da cidade."
+          widths={[400, 700, 1100]}
+          sizes="(min-width: 1024px) 560px, 92vw"
+          class="border-linha h-auto w-full border"
+        />
+        <figcaption class="text-suave mt-2 text-sm">
+          Mapa: © colaboradores do <a class="underline" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL).
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+</PageLayout>

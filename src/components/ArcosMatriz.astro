@@ -1,0 +1,130 @@
+---
+/**
+ * Os sete arcos do brasão da UFAPE, desenhados com os dados da matriz curricular:
+ * cada arco é uma etapa do curso e cada ponto é um componente, com área proporcional às horas.
+ */
+import matriz from '~/data/matriz.json';
+
+const cx = 300;
+const cy = 330;
+const raio = (h: number) => Math.sqrt(h) * 0.82;
+
+const etapas = [
+  ...matriz.periodos.slice(0, 6).map((p) => ({ rotulo: `${p.numero}.º`, itens: p.componentes })),
+  {
+    rotulo: '7.º ao 9.º',
+    itens: [
+      { nome: 'Optativas', total: 420, nucleo: null },
+      ...matriz.periodos.slice(7).flatMap((p) => p.componentes.filter((c) => c.nome !== 'Optativas')),
+    ],
+  },
+];
+
+const arcos = etapas.map((etapa, i) => {
+  const r = 84 + i * 33;
+  const n = etapa.itens.length;
+  const pontos = etapa.itens.map((c, j) => {
+    const ang = Math.PI * (1 - (j + 0.75) / (n + 0.5));
+    return { ...c, x: cx + r * Math.cos(ang), y: cy - r * Math.sin(ang), r: raio(c.total) };
+  });
+  return { ...etapa, r, pontos, d: `M${cx - r} ${cy}A${r} ${r} 0 0 1 ${cx + r} ${cy}` };
+});
+const cor = (nucleo: string | null | undefined) =>
+  nucleo === 'Núcleo Básico' ? '#ffffff' : nucleo === 'Núcleo Profissional' ? '#dba155' : '#393c47';
+---
+
+<figure>
+  <svg viewBox="0 0 600 362" class="h-auto w-full" role="img" aria-labelledby="arcos-titulo">
+    <title id="arcos-titulo">
+      Sete arcos com os componentes do curso, do 1.º período, no centro, até o trecho do 7.º ao 9.º, por fora.
+    </title>
+    {
+      arcos.map(({ d, pontos, r, rotulo }, i) => (
+        <g>
+          <path class="arco" d={d} pathLength="1" style={`--i:${i}`} />
+          {pontos.map((p) => (
+            <circle
+              class="ponto"
+              style={`--i:${i}`}
+              cx={p.x.toFixed(1)}
+              cy={p.y.toFixed(1)}
+              r={p.r.toFixed(1)}
+              fill={cor(p.nucleo)}
+              stroke={p.nucleo ? '#393c47' : '#dba155'}
+              stroke-width={p.nucleo ? 3 : 2.5}
+            >
+              <title>{`${p.nome}, ${p.total} h`}</title>
+            </circle>
+          ))}
+          <text
+            class:list={{ intermediario: i > 0 && i < 5 }}
+            x={i === 6 ? cx - r - 12 : cx + r}
+            y={cy + 24}
+            text-anchor={i === 6 ? 'start' : 'middle'}
+          >
+            {rotulo}
+          </text>
+        </g>
+      ))
+    }
+  </svg>
+  <figcaption class="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm text-white/85">
+    <span class="legenda"><i style="background:#fff"></i>Núcleo básico</span>
+    <span class="legenda"><i style="background:#dba155"></i>Núcleo profissional</span>
+    <span class="legenda"><i style="border:2px solid #dba155"></i>Optativas, projeto, estágio e TCC</span>
+    <span class="w-full">Cada arco é um período e cada ponto, um componente. Quanto maior o ponto, mais horas.</span>
+  </figcaption>
+</figure>
+
+<style>
+  text {
+    fill: #fff;
+    font-size: 14px;
+  }
+  @media (width < 40rem) {
+    text {
+      font-size: 22px;
+    }
+    .intermediario {
+      display: none;
+    }
+  }
+  .arco {
+    fill: none;
+    stroke: #fff;
+    stroke-opacity: 0.38;
+    stroke-width: 2.5;
+  }
+  .legenda {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+  }
+  .legenda i {
+    width: 0.8em;
+    height: 0.8em;
+    border-radius: 50%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .arco {
+      stroke-dasharray: 1;
+      animation: tracar 0.9s calc(var(--i) * 90ms) both ease-out;
+    }
+    .ponto {
+      animation: surgir 0.4s calc(300ms + var(--i) * 110ms) both ease-out;
+    }
+  }
+  @keyframes tracar {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes surgir {
+    from {
+      opacity: 0;
+    }
+  }
+</style>

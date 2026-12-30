@@ -1,0 +1,193 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import StructuredData from '~/components/common/StructuredData.astro';
+import DatasSisu from '~/components/DatasSisu.astro';
+import { curso, links } from '~/data/curso';
+import { sisu } from '~/data/sisu';
+
+const dec = (n: number) => n.toLocaleString('pt-BR', { minimumFractionDigits: 1 });
+
+const outras = [
+  { nome: 'Nota do Enem', texto: 'para vagas que sobram quando a lista de espera do SiSU acaba.' },
+  { nome: 'Transferência interna', texto: 'para quem já estuda na UFAPE e quer mudar de curso, uma única vez.' },
+  { nome: 'Transferência externa', texto: 'para quem estuda em outra instituição, no mesmo curso ou em área afim.' },
+  { nome: 'Portador de diploma', texto: 'para quem já concluiu uma graduação.' },
+  { nome: 'Reintegração', texto: 'para quem perdeu o vínculo com o curso e quer voltar.' },
+  {
+    nome: 'Transferência ex officio',
+    texto: 'nos casos previstos em lei, como o de servidor federal transferido de cidade.',
+  },
+];
+
+const perguntas = [
+  {
+    p: 'Preciso saber programar antes de entrar?',
+    r: 'Não. Introdução à Programação I é uma disciplina do primeiro período e não tem pré-requisito. Ela tem 90 horas, a maior carga entre as disciplinas obrigatórias.',
+  },
+  {
+    p: 'O curso tem muita matemática?',
+    r: 'Tem. A matriz inclui geometria analítica, álgebra linear, três disciplinas de cálculo e duas de probabilidade, além de estatística. Geometria Analítica, no primeiro período, começa pela revisão de conteúdos do ensino médio, como equações, trigonometria e matrizes.',
+  },
+  {
+    p: 'Qual é a diferença entre Ciência de Dados e Ciência da Computação?',
+    r: 'A UFAPE oferece os dois cursos, e eles compartilham disciplinas de programação e matemática. Ciência da Computação forma para a computação em geral. Ciência de Dados se concentra em estatística, aprendizado de máquina e engenharia de dados.',
+  },
+  {
+    p: 'O curso é pago?',
+    r: 'Não. A UFAPE é uma universidade federal, pública e gratuita.',
+  },
+  {
+    p: 'Posso trabalhar enquanto estudo?',
+    r: 'As aulas são à tarde, de forma presencial, o que deixa a manhã e a noite livres. Lembre-se de reservar tempo para estudar fora da sala.',
+  },
+  {
+    p: 'Existe auxílio para quem precisa?',
+    r: 'Sim. A Pró-Reitoria de Assistência Estudantil seleciona estudantes por edital para auxílios financeiros, moradia e outros programas. A página Estrutura e apoio traz mais detalhes.',
+  },
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: perguntas.map(({ p, r }) => ({
+    '@type': 'Question',
+    name: p,
+    acceptedAnswer: { '@type': 'Answer', text: r },
+  })),
+};
+---
+
+<PageLayout
+  titulo="Como ingressar"
+  resumo={`A principal forma de entrada é o SiSU, com a nota do Enem. São ${curso.vagas} vagas por ano, todas para o primeiro semestre.`}
+>
+  <StructuredData slot="head" schema={schema} />
+
+  <section class="secao moldura">
+    <h2>Calendário do SiSU {sisu.edicao}</h2>
+    <div class="mt-8"><DatasSisu /></div>
+    <div class="prosa mt-10">
+      <p>
+        Vale a nota do Enem de 2024, 2025 ou 2026. Se você fez mais de uma prova, o SiSU escolhe a edição com a melhor
+        média ponderada para este curso. É preciso ter tirado mais que zero na redação e não ter participado como
+        treineiro.
+      </p>
+      <p>
+        Você pode escolher até duas opções de curso. Os prazos e os documentos da matrícula saem em edital da UFAPE.
+      </p>
+      <p class="flex flex-wrap gap-4 pt-2">
+        <a href={links.portalSisu} class="botao-borgonha !text-white !no-underline">Inscrever-se no portal do SiSU</a>
+        <a href={links.sisuUfape} class="inline-flex min-h-12 items-center">Página do SiSU na UFAPE</a>
+      </p>
+      <p class="text-suave text-base">
+        Fonte das datas: <a href={links.noticiaMec}>Ministério da Educação</a>. Confira o portal antes de cada etapa,
+        porque o calendário pode mudar.
+      </p>
+    </div>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura grid gap-14 lg:grid-cols-2">
+      <div>
+        <h2>Peso de cada prova</h2>
+        <p class="mt-3 mb-6">Matemática e linguagens contam mais na sua média.</p>
+        <table class="tabela">
+          <thead>
+            <tr
+              ><th scope="col">Prova</th><th scope="col" class="num">Peso</th><th scope="col" class="num"
+                >Nota mínima</th
+              ></tr
+            >
+          </thead>
+          <tbody>
+            {
+              sisu.pesos.map(({ prova, peso, minima }) => (
+                <tr>
+                  <th scope="row" class="font-normal">
+                    {prova}
+                  </th>
+                  <td class="num font-bold">{dec(peso)}</td>
+                  <td class="num">{minima || 'não há'}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+        <p class="text-suave mt-4 text-base">A média mínima no Enem é {sisu.notaMinimaMedia} pontos.</p>
+      </div>
+      <div>
+        <h2>Distribuição das vagas</h2>
+        <p class="mt-3 mb-6">
+          São {sisu.ampla} vagas de ampla concorrência e {curso.vagas - sisu.ampla} reservadas para quem fez todo o ensino
+          médio em escola pública.
+        </p>
+        <table class="tabela">
+          <thead>
+            <tr>
+              <th scope="col">Vagas reservadas</th>
+              <th scope="col" class="num">Renda até 1<br />salário mínimo*</th>
+              <th scope="col" class="num">Qualquer<br />renda</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              sisu.reservadas.map(({ grupo, ateUmSalario, qualquerRenda }) => (
+                <tr>
+                  <th scope="row" class="font-normal">
+                    {grupo}
+                  </th>
+                  <td class="num font-bold">{ateUmSalario}</td>
+                  <td class="num font-bold">{qualquerRenda}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+        <p class="text-suave mt-4 text-base">
+          * Renda familiar bruta por pessoa. Também contam as escolas comunitárias de educação do campo conveniadas com
+          o poder público. Fonte dos dois quadros: <a class="elo" href={links.termoAdesao}
+            >Termo de Adesão da UFAPE ao SiSU 2027 (PDF)</a
+          >.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao moldura">
+    <h2>Perguntas frequentes</h2>
+    <div class="mt-8 max-w-4xl">
+      {
+        perguntas.map(({ p, r }) => (
+          <details class="abre border-linha border-t last:border-b">
+            <summary class="hover:text-borgonha flex min-h-14 items-center gap-4 py-3 text-lg font-bold">
+              <span class="flex-1">{p}</span>
+              <svg class="sinal text-borgonha shrink-0" width="16" height="16" viewBox="0 0 14 14" aria-hidden="true">
+                <path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" />
+              </svg>
+            </summary>
+            <p class="max-w-[65ch] pb-5">{r}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura">
+      <h2>Outras formas de entrada</h2>
+      <p class="mt-3 max-w-[65ch]">
+        Dependem de vagas disponíveis e de edital da UFAPE, exceto a transferência ex officio, que pode ocorrer em
+        qualquer época.
+      </p>
+      <dl class="mt-8">
+        {
+          outras.map(({ nome, texto }) => (
+            <div class="border-linha grid gap-x-8 border-t py-4 md:grid-cols-[16rem_1fr]">
+              <dt class="text-ardosia font-bold">{nome}</dt>
+              <dd class="first-letter:uppercase">{texto}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+</PageLayout>

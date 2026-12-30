@@ -1,0 +1,13 @@
+---
+// Sete semiarcos concêntricos, o grafismo de canto usado no Memorial Descritivo da marca.
+const raios = Array.from({ length: 7 }, (_, i) => 150 + i * 22);
+---
+
+<svg
+  class="absolute right-0 bottom-0 hidden h-[78%] w-auto md:block"
+  viewBox="0 0 300 290"
+  fill="none"
+  aria-hidden="true"
+>
+  {raios.map((r) => <circle cx="300" cy="290" r={r} stroke="#393c47" stroke-opacity=".16" stroke-width="4" />)}
+</svg>

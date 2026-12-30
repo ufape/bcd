@@ -1,0 +1,109 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { links } from '~/data/curso';
+import { getPermalink } from '~/utils/permalinks';
+
+const funcoes = [
+  { nome: 'Integrante de equipe', texto: 'cria análises, modelos e soluções em times técnicos ou científicos.' },
+  {
+    nome: 'Coordenação de equipe',
+    texto: 'conduz projetos de dados e inteligência artificial que reúnem várias áreas.',
+  },
+  { nome: 'Consultoria', texto: 'orienta empresas e órgãos públicos sobre o uso responsável de dados e IA.' },
+  { nome: 'Empreendedorismo', texto: 'transforma uma solução baseada em dados em negócio próprio.' },
+  { nome: 'Pesquisa', texto: 'desenvolve novas técnicas e pode seguir para o mestrado e o doutorado.' },
+];
+---
+
+<PageLayout
+  titulo="O curso"
+  resumo="O que faz um cientista de dados, o que você aprende na UFAPE e onde pode trabalhar depois de formado."
+>
+  <section class="secao moldura">
+    <div class="prosa prosa-dupla">
+      <h2>O que é ciência de dados</h2>
+      <p>
+        Ciência de dados é o trabalho de coletar, organizar, analisar e interpretar dados para apoiar decisões. A área
+        junta computação, estatística e matemática. Seus métodos servem a qualquer atividade que produza dados, como
+        saúde, educação, agricultura, comércio e gestão pública.
+      </p>
+      <p>
+        No curso, você aprende a construir modelos de inteligência artificial e os sistemas que cuidam dos dados usados
+        por eles. Aprende também a reconhecer vieses, proteger a privacidade das pessoas e explicar as decisões de um
+        modelo. Por isso, Ética em Ciência de Dados é uma disciplina do primeiro período.
+      </p>
+      <h2>O que você saberá fazer</h2>
+      <ul>
+        <li>Coletar, tratar, armazenar e visualizar dados de fontes diferentes.</li>
+        <li>Criar e avaliar modelos de aprendizado de máquina e de previsão.</li>
+        <li>Projetar bancos de dados e fluxos para grandes volumes de informação.</li>
+        <li>Desenvolver soluções que entendem textos e imagens.</li>
+        <li>Planejar experimentos e tirar conclusões com base estatística.</li>
+        <li>Trabalhar de acordo com a Lei Geral de Proteção de Dados (LGPD).</li>
+        <li>Colaborar com profissionais de outras áreas em projetos comuns.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura">
+      <h2>Onde você pode atuar</h2>
+      <p class="mt-4 max-w-[65ch]">
+        O projeto do curso prevê atuação em empresas de tecnologia, startups, instituições públicas e centros de
+        inovação e pesquisa. No Agreste, a agropecuária e os serviços ligados a ela já usam cada vez mais dados. No
+        Recife, o Porto Digital reúne empresas de tecnologia de todos os portes.
+      </p>
+      <dl class="mt-8">
+        {
+          funcoes.map(({ nome, texto }) => (
+            <div class="border-linha grid gap-x-8 border-t py-4 md:grid-cols-[16rem_1fr]">
+              <dt class="text-ardosia text-lg font-bold">{nome}</dt>
+              <dd class="first-letter:uppercase">{texto}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+
+  <section class="secao moldura">
+    <div class="prosa prosa-dupla">
+      <h2>Por que estudar na UFAPE</h2>
+      <p>
+        O Agreste Meridional não tinha bacharelado em Ciência de Dados em instituição pública federal. Com o curso, quem
+        mora na região pode se formar na área sem se mudar para a capital.
+      </p>
+      <p>
+        As aulas à tarde facilitam a viagem de quem vem de cidades vizinhas. Quem precisa também consegue conciliar os
+        estudos com estágio ou trabalho pela manhã.
+      </p>
+      <p>
+        O contato com a prática começa cedo e cresce ao longo do curso. No 8.º período, o Projeto Interdisciplinar
+        dedica 120 horas a uma solução completa, do levantamento do problema à apresentação dos resultados. No 9.º, você
+        cumpre 300 horas de estágio. A extensão, com 320 horas, leva o que você aprende a escolas, prefeituras e outros
+        parceiros.
+      </p>
+      <h2>Como o curso nasceu</h2>
+      <p>
+        O curso surgiu da experiência do <a href={links.computacao}>Bacharelado em Ciência da Computação</a>, que
+        funciona em Garanhuns desde 2008. Um grupo de professores começou a desenhar a proposta em setembro de 2024. Em
+        agosto de 2026, o projeto foi contemplado no Programa Universidades Transformadoras, do Ministério da Educação,
+        que destinou à UFAPE novas vagas de docentes.
+      </p>
+      <p>
+        O projeto pedagógico segue os referenciais de formação da Sociedade Brasileira de Computação para os
+        bacharelados em Ciência de Dados e em Inteligência Artificial. A primeira turma entra em 2027.
+      </p>
+      <h2>Experimente antes de entrar</h2>
+      <p>
+        O livro Introdução à Ciência de Dados, que tem um docente do curso entre os autores, abriu o material de
+        laboratório. São sete roteiros com dados dos municípios do Agreste, que você pode abrir no navegador: <a
+          href={links.materialAberto}>veja o repositório no GitHub</a
+        >.
+      </p>
+      <p class="pt-4">
+        <a href={getPermalink('/matriz-curricular')}><strong>Ver a matriz curricular</strong></a>
+      </p>
+    </div>
+  </section>
+</PageLayout>

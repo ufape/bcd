@@ -1,0 +1,83 @@
+---
+import { Image } from 'astro:assets';
+import logotipo from '~/assets/images/logotipo-ufape.png';
+import { menu, chamada } from '~/navigation';
+import { getHomePermalink } from '~/utils/permalinks';
+
+const atual = (href: string) => Astro.url.pathname.replace(/\/?$/, '/').startsWith(href);
+---
+
+<header class="border-linha sticky top-0 z-40 border-b bg-white">
+  <div class="moldura flex min-h-18 items-center justify-between gap-6">
+    <a
+      href={getHomePermalink()}
+      class="flex items-center gap-3 py-3 sm:gap-4"
+      aria-label="Ciência de Dados UFAPE, página inicial"
+    >
+      <Image
+        src={logotipo}
+        alt="UFAPE"
+        width={132}
+        densities={[1, 2]}
+        loading="eager"
+        class="h-auto w-[104px] sm:w-[132px]"
+      />
+      <span class="border-linha text-ardosia border-l pl-3 leading-tight font-bold whitespace-nowrap sm:pl-4 sm:text-lg"
+        >Ciência<br />de Dados</span
+      >
+    </a>
+
+    <nav aria-label="Principal" class="hidden items-center xl:flex">
+      {
+        menu.map(({ text, href }) => (
+          <a
+            href={href}
+            aria-current={atual(href) ? 'page' : undefined}
+            class="hover:text-borgonha aria-[current]:text-borgonha aria-[current]:decoration-borgonha flex min-h-11 items-center px-2.5 whitespace-nowrap underline decoration-transparent decoration-2 underline-offset-8"
+          >
+            {text}
+          </a>
+        ))
+      }
+      <a href={chamada.href} class="botao-borgonha ml-3 min-h-11 px-5 py-2 whitespace-nowrap">{chamada.text}</a>
+    </nav>
+
+    <details class="menu xl:hidden">
+      <summary class="text-ardosia flex min-h-11 min-w-11 cursor-pointer items-center gap-2 font-bold">
+        <svg width="22" height="16" viewBox="0 0 22 16" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M0 2h22M0 8h22M0 14h22"></path>
+        </svg>
+        Menu
+      </summary>
+      <nav aria-label="Principal" class="border-linha absolute inset-x-0 top-full border-b bg-white shadow-lg">
+        <ul class="moldura py-3">
+          {
+            menu.map(({ text, href }) => (
+              <li class="border-linha border-b">
+                <a
+                  href={href}
+                  aria-current={atual(href) ? 'page' : undefined}
+                  class="aria-[current]:text-borgonha flex min-h-12 items-center text-lg aria-[current]:font-bold"
+                >
+                  {text}
+                </a>
+              </li>
+            ))
+          }
+          <li class="py-4">
+            <a href={chamada.href} class="botao-borgonha w-full">{chamada.text}</a>
+          </li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+</style>

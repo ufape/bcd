@@ -1,0 +1,27 @@
+---
+import { getCollection, render } from 'astro:content';
+import PageLayout from '~/layouts/PageLayout.astro';
+import { getPermalink } from '~/utils/permalinks';
+import { formatarData } from '~/utils/utils';
+
+export async function getStaticPaths() {
+  const noticias = await getCollection('noticias', ({ data }) => !data.rascunho);
+  return noticias.map((noticia) => ({ params: { id: noticia.id }, props: { noticia } }));
+}
+
+const { noticia } = Astro.props;
+const { Content } = await render(noticia);
+const { titulo, resumo, data } = noticia.data;
+---
+
+<PageLayout
+  titulo={titulo}
+  resumo={resumo}
+  metadata={{ type: 'article' }}
+  trilha={[{ text: 'Notícias', href: getPermalink('/noticias') }, { text: titulo }]}
+>
+  <article class="secao moldura">
+    <p class="text-suave mb-6">Publicado em <time datetime={data.toISOString()}>{formatarData(data)}</time></p>
+    <div class="prosa"><Content /></div>
+  </article>
+</PageLayout>

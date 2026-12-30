@@ -1,0 +1,87 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import Componente from '~/components/Componente.astro';
+import matriz from '~/data/matriz.json';
+import { formatarHoras } from '~/utils/utils';
+
+const maior = Math.max(...matriz.carga.map((c) => c.horas));
+---
+
+<PageLayout
+  titulo="Matriz curricular"
+  resumo="São 3.200 horas em nove períodos. Abra uma disciplina para ver a ementa e os pré-requisitos."
+>
+  <section class="secao moldura">
+    <h2>Como as horas se dividem</h2>
+    <table class="mt-8 w-full max-w-4xl text-left">
+      <caption class="sr-only">Carga horária por tipo de componente</caption>
+      <thead class="sr-only">
+        <tr><th scope="col">Componente</th><th scope="col">Horas</th></tr>
+      </thead>
+      <tbody>
+        {
+          matriz.carga.map(({ nome, horas }) => (
+            <tr class="grid py-1.5 sm:grid-cols-[17rem_1fr] sm:items-center">
+              <th scope="row" class="font-normal">
+                {nome}
+              </th>
+              <td class="flex items-center gap-3">
+                <span class="bg-borgonha h-5 rounded-r-sm" style={`width:${((horas / maior) * 78).toFixed(1)}%`} />
+                <span class="font-bold whitespace-nowrap tabular-nums">{formatarHoras(horas)}</span>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+    <p class="text-suave mt-6 max-w-[68ch]">
+      As atividades de extensão (ACEX) e as complementares (ACC) são cumpridas ao longo do curso, fora das disciplinas.
+      Valem, por exemplo, projetos com a comunidade, monitoria, iniciação científica e participação em eventos.
+    </p>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura">
+      <h2>Disciplinas por período</h2>
+      <div class="mt-10 grid items-start gap-x-14 gap-y-12 lg:grid-cols-2">
+        {
+          matriz.periodos.map((p) => (
+            <section aria-labelledby={`periodo-${p.numero}`}>
+              <h3 id={`periodo-${p.numero}`} class="flex items-baseline justify-between pb-3 text-2xl">
+                {p.numero}.º período <span class="text-suave text-base font-normal">{p.total} h</span>
+              </h3>
+              {p.componentes.map((c) => (
+                <Componente componente={c} />
+              ))}
+            </section>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="secao moldura">
+    <h2>Optativas</h2>
+    <p class="mt-4 mb-10 max-w-[65ch]">
+      Você cursa 420 horas de optativas, no 7.º e no 8.º períodos, e escolhe entre os componentes abaixo. A oferta varia
+      a cada semestre.
+    </p>
+    <div class="grid items-start gap-x-14 gap-y-12 lg:grid-cols-2">
+      {
+        matriz.eixos.map((e, i) => (
+          <section aria-labelledby={`eixo-${i}`}>
+            <h3 id={`eixo-${i}`} class="pb-3">
+              {e.nome}
+            </h3>
+            {e.componentes.map((c) => (
+              <Componente componente={c} />
+            ))}
+          </section>
+        ))
+      }
+    </div>
+    <p class="text-suave mt-12 max-w-[68ch]">
+      Fonte: Projeto Pedagógico do Curso de Bacharelado em Ciência de Dados, válido a partir de 2027.1.
+    </p>
+  </section>
+</PageLayout>

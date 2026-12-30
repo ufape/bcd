@@ -1,0 +1,1052 @@
+{
+  "carga": [
+    {
+      "nome": "Disciplinas obrigatórias",
+      "horas": 1800
+    },
+    {
+      "nome": "Disciplinas optativas",
+      "horas": 420
+    },
+    {
+      "nome": "Extensão (ACEX)",
+      "horas": 320
+    },
+    {
+      "nome": "Estágio obrigatório",
+      "horas": 300
+    },
+    {
+      "nome": "Trabalho de Conclusão de Curso",
+      "horas": 150
+    },
+    {
+      "nome": "Projeto Interdisciplinar",
+      "horas": 120
+    },
+    {
+      "nome": "Atividades complementares (ACC)",
+      "horas": 90
+    }
+  ],
+  "periodos": [
+    {
+      "numero": 1,
+      "componentes": [
+        {
+          "id": "analise-exploratoria-de-dados",
+          "nome": "Análise Exploratória de Dados",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Origens e tendências da estatística, séries estatísticas. Métodos e técnicas de pesquisa. Conceitos introdutórios sobre amostragem. Medidas de posição e dispersão. Momentos, assimetria e curtose. Diagramas de dispersão e simetria. Densidade. Comparação de distribuições. Análise de dados bidimensionais: distribuições marginais e condicionais, medidas de dependência e representação gráfica. Aplicação prática de técnicas descritivas e exploração de dados em ambiente de laboratório com o uso de softwares estatísticos."
+        },
+        {
+          "id": "etica-em-ciencia-de-dados",
+          "nome": "Ética em Ciência de Dados",
+          "teorica": 30,
+          "pratica": 0,
+          "total": 30,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Estudo dos fundamentos éticos e legais relacionados à Ciência de Dados. Análise crítica dos impactos sociais, econômicos e políticos decorrentes do uso de sistemas automatizados. Discussão sobre preconceito algorítmico, justiça social, explicabilidade, responsabilidade e transparência em decisões tomadas por Ciência de Dados. Abordagem da privacidade e proteção de dados à luz da LGPD e de normativas internacionais. Avaliação de diretrizes, boas práticas e regulamentações aplicáveis ao desenvolvimento e aplicação ética da Ciência de Dados."
+        },
+        {
+          "id": "geometria-analitica",
+          "nome": "Geometria Analítica",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Conjuntos numéricos e operações; Módulo de um número real e propriedades do módulo; Produtos notáveis e racionalização de denominadores; Equações do 1º e 2º graus; Círculo trigonométrico, razões trigonométricas; Matrizes, determinantes e sistemas lineares. Vetores no plano e no espaço. Produtos interno, vetorial e misto. Retas e Planos. Distâncias; Cônicas; Cilindros e superfícies quádricas."
+        },
+        {
+          "id": "introducao-a-ciencia-de-dados",
+          "nome": "Introdução à Ciência de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Visão geral, história e conceitos fundamentais da Ciência de Dados. Perfis profissionais e atuação multidisciplinar. O ciclo de vida dos dados e metodologias de processo (CRISP-DM e OSEMN). Ambientes interativos e ecossistema de ferramentas em linguagem Python. Ingestão e integração de dados de múltiplas fontes (arquivos estruturados, APIs e noções de web scraping). Engenharia de dados inicial: diagnóstico de qualidade, tratamento de inconsistências, dados ausentes e conversão de estruturas. Princípios de comunicação, visualização narrativa e Data Storytelling para apoio à tomada de decisão em negócios."
+        },
+        {
+          "id": "introducao-a-programacao-i",
+          "nome": "Introdução à Programação I",
+          "teorica": 60,
+          "pratica": 30,
+          "total": 90,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Introdução a algoritmos e pseudocódigos. Introdução à programação imperativa: variáveis, constantes e expressões. Controle de fluxo de execução e repetição. Estruturas triviais de dados: vetores, matrizes e registros. Noções de funções. Comandos de atribuição e declaração de constantes, variáveis e tipos de dados. Expressões. Ponteiros. Instruções condicionais de controle de fluxo. Bibliotecas definidas pelo usuário. Recursividade. Alocação dinâmica de memória."
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 2,
+      "componentes": [
+        {
+          "id": "algoritmos-e-estrutura-de-dados-i",
+          "nome": "Algoritmos e Estruturas de Dados I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Programação I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Análise, estratégias e soluções de problemas. Conceitos na linguagem de programação C. Estruturas de dados lineares e seus algoritmos. Algoritmos de Ordenação e Busca. Noções de complexidade de algoritmos."
+        },
+        {
+          "id": "calculo-i",
+          "nome": "Cálculo I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Funções, Limites e Derivadas; Regras de Derivação; Aplicações das Derivadas. Primitivas."
+        },
+        {
+          "id": "ingles-instrumental",
+          "nome": "Inglês Instrumental",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Estratégias de leitura de textos acadêmicos em língua inglesa, com fins de compreensão textual. Estudo das estruturas gramaticais básicas envolvidas no processamento textual. Ênfase em textos do domínio discursivo acadêmico da área de ciências da computação."
+        },
+        {
+          "id": "introducao-a-inteligencia-artificial",
+          "nome": "Introdução à Inteligência Artificial",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Programação I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Conceitos, fundamentação histórica e paradigmas da Inteligência Artificial. Agentes inteligentes e caracterização de ambientes de tarefas. Solução de problemas via algoritmos de busca não informada, busca informada (heurísticas) e busca adversarial em jogos. IA Simbólica: representação do conhecimento, raciocínio lógico e sistemas baseados em regras. Panorama e intuição dos paradigmas de Aprendizado de Máquina (Supervisionado, Não Supervisionado e por Reforço). Visão geral de subáreas contemporâneas: Processamento de Linguagem Natural, Visão Computacional e IA Generativa. Questões éticas, limitações, alinhamento e impactos socioeconômicos."
+        },
+        {
+          "id": "programacao-orientada-a-objetos",
+          "nome": "Programação Orientada a Objetos",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Programação I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Conceitos fundamentais da programação orientada a objetos: Classes, objetos, atributos, métodos, encapsulamento. Relacionamento entre classes via associação e herança. Polimorfismo. Coleções. Exceções. Diagramas UML. Arquitetura de software."
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 3,
+      "componentes": [
+        {
+          "id": "algebra-linear",
+          "nome": "Álgebra Linear",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Geometria Analítica"
+          ],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Vetores; Matrizes; Operações elementares e sistemas de equações; Espaços vetorias (subespaços, dependência e independência linear, base e dimensão, espaço linha, espaço coluna e posto, dimensão do conjunto solução de um sistema linear); Determinantes; Transformações lineares (núcleo e imagem, representação por matrizes, mudança de base, auto valor, auto vetor e diagonalização)."
+        },
+        {
+          "id": "algoritmos-e-estrutura-de-dados-ii",
+          "nome": "Algoritmos e Estruturas de Dados II",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Estruturas de dados lineares e hierárquicas. Árvores binárias e seus algoritmos. Árvores Balanceadas e seus algoritmos. Grafos e seus algoritmos. Tabelas hash."
+        },
+        {
+          "id": "aprendizado-supervisionado",
+          "nome": "Aprendizado Supervisionado",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Introdução a Aprendizagem de Máquina. Classificação e. Avaliação de classificadores. Pré-processamento dos dados. Regressão linear e avaliação. Projeto."
+        },
+        {
+          "id": "calculo-ii",
+          "nome": "Cálculo II",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Geometria Analítica",
+            "Cálculo I"
+          ],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Integrais indefinidas, integrais definidas e integrais impróprias; Técnicas de Integração; Aplicações das Integrais; Curvas Planas e Coordenadas Polares; Funções Vetoriais."
+        },
+        {
+          "id": "logica-matematica-i",
+          "nome": "Lógica Matemática I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Teoria dos Conjuntos. Lógica Proposicional. Conceitos básicos sobre números inteiros. Técnicas de demonstração."
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 4,
+      "componentes": [
+        {
+          "id": "aprendizado-nao-supervisionado",
+          "nome": "Aprendizado Não Supervisionado",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II",
+            "Álgebra Linear"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Fundamentos de Aprendizado Não Supervisionado. Medidas de similaridade e dissimilaridade. Técnicas de agrupamento particional, hierárquico, baseado em densidade e probabilístico. Avaliação e validação de agrupamentos. Mineração de padrões frequentes e regras de associação. Redução de dimensionalidade e aprendizado de representações. Técnicas lineares e não lineares de redução de dimensionalidade. Autoencoders para representação latente dos dados. Planejamento, execução e análise de experimentos em Aprendizado Não Supervisionado com aplicações em problemas reais."
+        },
+        {
+          "id": "aprendizado-profundo",
+          "nome": "Aprendizado Profundo",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Álgebra Linear",
+            "Cálculo II",
+            "Aprendizado Supervisionado"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Introdução ao Aprendizado Profundo; Fundamentos Matemáticos e Computacionais; Redes Neurais Artificiais e Redes Profundas; Redes Neurais Recorrentes, Autoencoders, Mecanismos e Atenção e Redes Neurais em Grafos (GNNs)"
+        },
+        {
+          "id": "banco-de-dados",
+          "nome": "Banco de Dados",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Sistemas de Processamento de Arquivos. Arquiteturas de SGDBs. Modelagem de dados. Modelo E-R e suas variações. Modelo Relacional. Regras de Integridade do Modelo Relacional. Álgebra Relacional. Transformação de Diagrama E-R para esquema relacional. Normalização. SQL: DML e DDL. Integridade em Banco de Dados. Segurança em Banco de Dados. Introdução a Bancos de Dados NoSQL. Tópicos Emergentes em Bancos de Dados."
+        },
+        {
+          "id": "calculo-iii",
+          "nome": "Cálculo III",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Cálculo II"
+          ],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Funções de várias variáveis reais; Derivadas Parciais; Integrais Múltiplas; Cálculo Vetorial."
+        },
+        {
+          "id": "teoria-das-probabilidades-i",
+          "nome": "Teoria das Probabilidades I",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Cálculo I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Experimento aleatório, espaços de probabilidade, axiomas de Kolmogorov, probabilidade condicional e independência, Teorema de Bayes, função de distribuição, variáveis aleatórias discretas, variáveis aleatórias contínuas, distribuições discretas importantes, distribuições contínuas mais importantes. Variáveis n-dimensionais. Teoremas limites."
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 5,
+      "componentes": [
+        {
+          "id": "aprendizado-por-reforco",
+          "nome": "Aprendizado por Reforço",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": null
+        },
+        {
+          "id": "engenharia-de-dados",
+          "nome": "Engenharia de Dados",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Fundamentos e arquitetura de Engenharia de Dados. Ciclo de vida e ecossistema de dados. Fontes, formatos, ingestão, integração e transformação de dados. Pipelines de dados e processos ETL e ELT. Processamento em lote e em fluxo. Armazenamento analítico: Data Warehouses, Data Lakes e arquiteturas Lakehouse. Processamento distribuído e tecnologias para grandes volumes de dados. Orquestração e automação de pipelines. Qualidade, observabilidade, linhagem, governança e segurança de dados. Arquiteturas de dados em ambientes locais e em nuvem. Projeto, implementação e avaliação de pipelines de dados."
+        },
+        {
+          "id": "matematica-discreta-i",
+          "nome": "Matemática Discreta I",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [
+            "Lógica Matemática I"
+          ],
+          "nucleo": "Núcleo Básico",
+          "ementa": "Introdução à combinatória: relações de equivalência, classes de equivalência, partições, multiconjuntos, inclusão-exclusão, princípio da casa dos pombos. Teoria dos Números: teorema de Euclides (divisão), teorema de Euclides (MDC), aritmética modular, o teorema do resto chinês, teorema fundamental da aritmética, infinitude dos primos. Teoria dos Grafos: definição de grafos, subgrafos, conexão, árvores, coloração, grafos bipartidos, grafos planares, grafos não planares."
+        },
+        {
+          "id": "series-temporais",
+          "nome": "Séries Temporais",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Aprendizado Profundo",
+            "Teoria das Probabilidades I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Conceitos fundamentais de dados temporais e análise exploratória. Métodos estatísticos clássicos de suavização e modelos estocásticos univariados (ARIMA/SARIMA). Formulação de séries temporais como Aprendizado Supervisionado: engenharia de atributos (lags, janelas móveis) e modelos baseados em árvores. Introdução às Redes Neurais para sequências temporais: Redes Neurais Recorrentes (RNN), LSTM, GRU e visão conceitual/prática de Transformers para séries temporais. Validação cruzada temporal (backtesting) e métricas de avaliação. Aplicação prática computacional."
+        },
+        {
+          "id": "teoria-das-probabilidades-ii",
+          "nome": "Teoria das Probabilidades II",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Cálculo III",
+            "Teoria das Probabilidades I"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": null
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 6,
+      "componentes": [
+        {
+          "id": "inferencia-estatistica-i",
+          "nome": "Inferência Estatística I",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Teoria das Probabilidades II"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Amostras. Distribuições amostrais. Estimação pontual e por intervalo. Métodos de Estimação: Método dos momentos e Máxima verossimilhança. Propriedades dos estimadores. Métodos para construção de intervalos de confiança. Intervalos de Confiança. Testes de hipóteses."
+        },
+        {
+          "id": "metodologia-cientifica",
+          "nome": "Metodologia Científica",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": "Núcleo Básico",
+          "ementa": "A ciência e o método científico. Pesquisa em Computação. Escrita científica. Apresentação científica."
+        },
+        {
+          "id": "modelos-de-regressao-i",
+          "nome": "Modelos de Regressão I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Teoria das Probabilidades II"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Revisão de resultados importantes sobre matrizes. Distribuição de formas lineares e quadráticas de Vetores aleatórios conjuntamente normais. Regressão linear simples. Modelos de regressão linear Múltipla. Análise de resíduos. Variáveis Dummy. Transformação de variáveis: modelo box-cox. Consistência do estimador de mínimos quadrados. Métodos de diagnóstico."
+        },
+        {
+          "id": "processamento-de-linguagem-natural",
+          "nome": "Processamento de Linguagem Natural",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Aprendizado Profundo"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Fundamentos do Processamento de Linguagem Natural. Aspectos linguísticos aplicados ao processamento computacional da linguagem. Pré-processamento, normalização e representação de textos. Modelos vetoriais de palavras e documentos. Métodos estatísticos e de Aprendizado de Máquina aplicados à linguagem natural. Modelagem de sequências. Redes neurais aplicadas ao PLN. Mecanismos de atenção e arquiteturas Transformers. Modelos de linguagem pré-treinados e Grandes Modelos de Linguagem. Principais tarefas de PLN, incluindo classificação de textos, análise de sentimentos, reconhecimento de entidades nomeadas, tradução automática, sumarização, sistemas de perguntas e respostas e geração de texto. Avaliação de sistemas de PLN. Aspectos éticos, vieses e limitações de modelos de linguagem. Implementação e aplicações práticas."
+        },
+        {
+          "id": "projeto-e-analise-de-algoritmos-i",
+          "nome": "Projeto e Análise de Algoritmos I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II"
+          ],
+          "nucleo": "Núcleo Profissional",
+          "ementa": "Corretude de Algoritmos Recursivos. Corretude de Algoritmos Iterativos. Notação e Análise Assintótica. Complexidade (tempo) de Algoritmos Recursivos. Complexidade (tempo) de Algoritmos Iterativos. Algoritmos Gulosos. Programação Dinâmica. Back-tracking. Branch-and-Bound. NP-Completude."
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 7,
+      "componentes": [
+        {
+          "id": "optativas",
+          "nome": "Optativas",
+          "teorica": 0,
+          "pratica": 0,
+          "total": 300,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": null
+        }
+      ],
+      "total": 300
+    },
+    {
+      "numero": 8,
+      "componentes": [
+        {
+          "id": "projeto-interdisciplinar",
+          "nome": "Projeto Interdisciplinar",
+          "teorica": 0,
+          "pratica": 120,
+          "total": 120,
+          "preRequisitos": [
+            "Aprendizado Profundo"
+          ],
+          "nucleo": null,
+          "ementa": "Concepção, planejamento e desenvolvimento prático de um produto ou solução de Ciência de Dados end-to-end para a resolução de um problema real. Aplicação do ciclo de vida de dados e Aprendizado de Máquina: definição do problema, coleta e engenharia de dados, modelagem, avaliação, implantação e governança. Comunicação técnica, apresentação de resultados (Data Storytelling) e trabalho em equipe."
+        },
+        {
+          "id": "optativas",
+          "nome": "Optativas",
+          "teorica": 0,
+          "pratica": 0,
+          "total": 120,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": null
+        }
+      ],
+      "total": 240
+    },
+    {
+      "numero": 9,
+      "componentes": [
+        {
+          "id": "estagio-obrigatorio",
+          "nome": "Estágio Obrigatório",
+          "teorica": 0,
+          "pratica": 300,
+          "total": 300,
+          "preRequisitos": [
+            "Aprendizado Profundo"
+          ],
+          "nucleo": null,
+          "ementa": "Aplicação prática de conhecimentos de Ciência de Dados e Aprendizado Profundo em ambiente profissional ou de investigação aplicada. Execução de projetos ponta a ponta (end-to-end) de Ciência de Dados: desde a formulação do problema de negócio/pesquisa, engenharia e pipelines de dados, até à modelação avançada (machine learning/deep learning), MLOps, ética em dados e comunicação de insights (data storytelling)."
+        },
+        {
+          "id": "trabalho-de-conclusao-de-curso",
+          "nome": "Trabalho de Conclusão de Curso",
+          "teorica": 150,
+          "pratica": 0,
+          "total": 150,
+          "preRequisitos": [
+            "Aprendizado Profundo"
+          ],
+          "nucleo": null,
+          "ementa": "Formalização do trabalho acadêmico orientado para a conclusão do curso de Ciência de Dados, com a produção e finalização da pesquisa a ser desenvolvido e defendido."
+        }
+      ],
+      "total": 450
+    }
+  ],
+  "eixos": [
+    {
+      "nome": "Fundamentos de Matemática, Estatística e Computação para Ciência de Dados",
+      "componentes": [
+        {
+          "id": "estatistica-computacional",
+          "nome": "Estatística Computacional",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Cálculo II",
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de computação estatística; programação e manipulação de dados em R e Python; geração de números pseudoaleatórios; simulação de variáveis aleatórias; métodos de Monte Carlo; métodos de reamostragem (Bootstrap e Jackknife); estimação de parâmetros e intervalos de confiança por métodos computacionais; testes de hipóteses por permutação; otimização numérica aplicada à inferência estatística; experimentos computacionais, visualização e reprodutibilidade de análises estatísticas."
+        },
+        {
+          "id": "estatistica-nao-parametrica",
+          "nome": "Estatística Não-Paramétrica",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Introdução aos métodos não paramétricos. Revisão de estatísticas de ordem. Problemas de uma amostra. Problemas de mais de uma amostra. Medidas de associação e correlação. Métodos de suavizamento."
+        },
+        {
+          "id": "inferencia-estatistica-ii",
+          "nome": "Inferência Estatística II",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Testes de hipótese. Hipóteses simples e hipóteses compostas. Testes de hipótese para a distribuição normal. Teste de qui-quadrado. Testes sequenciais. Estimador de Bayes. Intervalos de credibilidade. Testes Não paramétricos."
+        },
+        {
+          "id": "metodos-de-otimizacao",
+          "nome": "Métodos de Otimização",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [
+            "Cálculo II"
+          ],
+          "nucleo": null,
+          "ementa": "Programação Linear, Método Simplex. Programação Não-Linear: convexidade, otimização sem restrições, otimização com restrições, condições de otimalidade, métodos computacionais de otimização."
+        },
+        {
+          "id": "planejamento-de-experimentos-i",
+          "nome": "Planejamento de Experimentos I",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Modelos de Regressão I",
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos sobre planejamento de experimentos. Introdução aos modelos lineares de posto incompleto. Planos experimentais completamente aleatorizados e aleatorizados em blocos completos. Experimentos fatoriais."
+        },
+        {
+          "id": "processos-estocasticos",
+          "nome": "Processos Estocásticos",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Introdução. Processos Estocásticos homogêneos. Processos de Poisson, Cadeias de Markov a parâmetro discreto e a parâmetro contínuo: definições, propriedades, distribuições de equilíbrio. Exemplos e aplicações. Processos de Nascimento e Morte a parâmetro discreto e contínuo e aplicações. Introdução a Teoria de Filas. Introdução à Simulação Estocástica voltada para a simulação de sistemas de filas."
+        },
+        {
+          "id": "tecnicas-de-amostragem-i",
+          "nome": "Técnicas de Amostragem I",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos básicos. Amostragem aleatória simples. Amostragem sistemática. Amostragem de Bernoulli. Amostragem aleatória estratificada. Amostragem por conglomerados. Amostragem em dois estágios. Não-resposta."
+        }
+      ]
+    },
+    {
+      "nome": "Modelagem Estatística e Resolução de Problemas",
+      "componentes": [
+        {
+          "id": "analise-de-dados-para-tomada-de-decisao",
+          "nome": "Análise de Dados para Tomada de Decisão",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos da teoria da decisão e da análise de decisão multicritério. Estruturação de problemas decisórios: alternativas, critérios, objetivos, preferências e restrições. Matrizes de decisão, normalização de indicadores e ponderação de critérios. Métodos de decisão multicritério: soma ponderada, AHP, TOPSIS, ELECTRE e PROMETHEE. Métodos de decisão multiobjetivo e análise de fronteiras de Pareto. Técnicas de análise multivariada para apoio à decisão: análise de agrupamentos, análise de correspondência, análise fatorial e análise de componentes principais. Modelos estatísticos de apoio à decisão: regressão linear simples e múltipla, diagnóstico de regressão, regressão logística binária e multinomial e modelos de regressão para dados em painel. Decisão sob risco e incerteza. Análise de sensibilidade, robustez e construção de cenários. Aplicações computacionais de métodos multicritério na avaliação, seleção e priorização de alternativas."
+        },
+        {
+          "id": "modelagem-estatistica-e-preditiva",
+          "nome": "Modelagem Estatística e Preditiva",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos de modelagem: identificabilidade, sobreajuste, hierarquia, reparametrização, seleção e expansão de modelos. Análise de ajuste, Estudo dos resíduos, Regressão múltipla, Regressão Bayesiana, Violações de hipóteses básicas, Seleção de modelos, Multicolinearidade, Transformações de variáveis, Família exponencial e Modelos lineares generalizados, Regressão não linear."
+        },
+        {
+          "id": "modelagem-matematica",
+          "nome": "Modelagem Matemática",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [
+            "Cálculo II"
+          ],
+          "nucleo": null,
+          "ementa": "Etapas da modelagem matemática e computacional. Fundamentos de equações diferenciais ordinárias com ênfase aplicada. Estudo de modelos descritos por formulação matemática contínua. Métodos numéricos para resolução de equações diferenciais ordinárias. Fundamentos de visualização científica."
+        },
+        {
+          "id": "simulacao-e-modelagem-de-sistemas",
+          "nome": "Simulação e Modelagem de Sistemas",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Introdução; Modelagem de sistemas. Modelos analíticos e Modelos de simulação. Processos estocásticos. Introdução à teoria das filas. Redes de filas. Geração de números pseudoaleatórios. Geração de variáveis aleatórias. Metodologia de projetos de modelagem e simulação de sistemas. Modelos voltados à simulação: definição, taxonomia e desenvolvimento. Validação de modelos de simulação. Praticas de modelagem e simulação. Linguagens de simulação. Estudo de casos."
+        }
+      ]
+    },
+    {
+      "nome": "Desenvolvimento de Sistemas",
+      "componentes": [
+        {
+          "id": "computacao-em-nuvem-para-ciencia-de-dados",
+          "nome": "Computação em Nuvem para Ciência de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de Computação em Nuvem e suas aplicações na Ciência de Dados. Conceitos, características, benefícios, desafios e modelos de serviços e implantação em nuvem. Virtualização, conteinerização, elasticidade, escalabilidade e gerenciamento de recursos computacionais. Arquiteturas e serviços de armazenamento, processamento e gerenciamento de dados em ambientes de nuvem. Bancos de dados gerenciados, Data Lakes, Data Warehouses e arquiteturas Lakehouse. Fundamentos de processamento distribuído e paralelo de dados. Construção e execução de pipelines de dados em ambientes de nuvem, incluindo processamento em lote e em fluxo contínuo. Serviços e plataformas de análise de dados e Aprendizado de Máquina em nuvem. Arquiteturas serverless, orquestração e automação de fluxos de trabalho. Fundamentos de segurança, privacidade, governança e controle de acesso a dados em ambientes de nuvem. Monitoramento, disponibilidade, otimização de desempenho e gerenciamento de custos. Ferramentas e aplicações práticas de Computação em Nuvem no desenvolvimento de soluções de Ciência de Dados."
+        },
+        {
+          "id": "desenvolvimento-distribuido-de-software",
+          "nome": "Desenvolvimento Distribuído de Software",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Gerência de Projeto; Engenharia de Requisitos; Processos de Software; Adaptação de Processos; Modelos de desenvolvimento; Métodos Ágeis; Scrum; XP"
+        },
+        {
+          "id": "engenharia-de-software-i",
+          "nome": "Engenharia de Software I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Programação Orientada a Objetos"
+          ],
+          "nucleo": null,
+          "ementa": "Definições, contexto e História da Engenharia de Software; Processos de Software; Manifesto ágil, Scrum, Extreme Programming e Kanban; Processos Waterfall; Outros Processos Iterativos: Espiral e Processo Unificado; Introdução aos Requisitos de Software; Requisitos funcionais e não funcionais; Histórias de Usuário; Casos de Uso; Produto Mínimo Viável; Testes A/B; Modelos de Software; UML e seus diagramas; Princípios de Projeto; Padrões de Projeto; Arquitetura de Software: Camadas, MVC, Microsserviços, Orientada a Mensagens e Publish/Subscribe; Testes de Software: Unidade, Integração, Sistemas. Outros tipos de testes: Caixa Preta e Caixa Branca; Testes de Aceitação: Alfa e Beta; Testes de Requisitos não funcionais; Refatoração; Catálogo de Refatoração; Integração Contínua; Implantação Contínua; Gerenciamento de Configuração; Sistemas de Controle de Versão; Uso de ferramentas de Inteligência Artificial para Codificação de Software; Autenticação e Autorização de usuários."
+        },
+        {
+          "id": "introducao-a-mlops",
+          "nome": "Introdução à MLOps",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Fundamentos de Machine Learning Operations (MLOps) e sua relação com Aprendizado de Máquina, Engenharia de Software e DevOps. Ciclo de vida de modelos de Aprendizado de Máquina, desde a experimentação até a implantação e manutenção em produção. Organização, rastreabilidade, reprodutibilidade e versionamento de dados, códigos, experimentos e modelos. Construção e automação de pipelines de Aprendizado de Máquina. Fundamentos de integração contínua, entrega contínua e treinamento contínuo (CI/CD/CT). Validação e testes de dados, modelos e componentes de sistemas de Aprendizado de Máquina. Empacotamento, conteinerização e disponibilização de modelos por meio de serviços e interfaces de programação (APIs). Implantação de modelos em ambientes locais e de nuvem. Monitoramento de desempenho, qualidade dos dados, desvio de dados e degradação dos modelos. Estratégias de atualização, retreinamento e gerenciamento do ciclo de vida de modelos. Ferramentas e plataformas de MLOps. Fundamentos de governança, segurança, confiabilidade e responsabilidade na operação de sistemas de Aprendizado de Máquina. Aplicações práticas de MLOps em projetos de Ciência de Dados."
+        },
+        {
+          "id": "programacao-paralela-e-distribuida",
+          "nome": "Programação Paralela e Distribuída",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Arquiteturas paralelas, programação paralela e aspectos de desempenho; Processos, comunicação e sincronização (IPC); Threads, comunicação e sincronização em memória compartilhada; Paralelismo com threads; Algoritmos de escalonamento; Processadores paralelos e distribuídos; Comunicação em Rede (sockets); Computação com Passagem de Mensagem (MPI)."
+        }
+      ]
+    },
+    {
+      "nome": "Engenharia e Exploração de Dados",
+      "componentes": [
+        {
+          "id": "mineracao-em-big-data",
+          "nome": "Mineração em Big Data",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de Mineração em Big Data e descoberta de conhecimento em grandes volumes de dados. Características, desafios e aplicações da mineração de dados massivos. Arquiteturas e paradigmas de processamento distribuído e paralelo aplicados à mineração de dados. Preparação, amostragem, particionamento e transformação de grandes conjuntos de dados. Técnicas e algoritmos escaláveis de classificação, regressão, agrupamento, mineração de padrões frequentes e regras de associação. Métodos de detecção de anomalias e identificação de padrões em grandes volumes de dados. Mineração de fluxos contínuos de dados (Data Streams) e processamento incremental. Fundamentos de mineração de textos, grafos e dados de redes em larga escala. Técnicas de redução de dimensionalidade, aproximação e amostragem para processamento eficiente. Ferramentas e frameworks computacionais de mineração distribuída. Avaliação de desempenho, escalabilidade, eficiência e qualidade dos resultados. Aspectos de privacidade, vieses, ética e responsabilidade na mineração de dados massivos. Desenvolvimento de aplicações práticas de mineração em Big Data em diferentes domínios."
+        },
+        {
+          "id": "qualidade-e-governanca-de-dados",
+          "nome": "Qualidade e Governança de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Engenharia de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos relacionados ao campo da qualidade de dados, as causas e problemas que levam à falta de qualidade de dados e as dimensões utilizadas para qualificar a qualidade de um repositório de dados. Conceitos, frameworks e modelos de governança de dados, metadados e governança na integração de dados."
+        },
+        {
+          "id": "topicos-especiais-em-ciencia-de-dados",
+          "nome": "Tópicos Especiais em Ciência de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Inferência Estatística I"
+          ],
+          "nucleo": null,
+          "ementa": "Estudo de temas emergentes e avanços contemporâneos em Ciência de Dados, abrangendo fundamentos teóricos, métodos computacionais, tecnologias e aplicações inovadoras. Investigação de tendências científicas e tecnológicas, análise crítica de pesquisas recentes e desenvolvimento de soluções para problemas reais. Conteúdo flexível, atualizado periodicamente conforme a evolução da área e as demandas acadêmicas, científicas e profissionais."
+        },
+        {
+          "id": "visualizacao-de-dados",
+          "nome": "Visualização de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Ciência de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos e aplicações da visualização de dados no contexto da Ciência de Dados. Princípios de percepção visual, cognição e representação gráfica da informação. Tipos de dados, variáveis e técnicas de codificação visual. Métodos e técnicas de visualização de dados quantitativos, categóricos, temporais, multidimensionais e geoespaciais. Visualização de distribuições, correlações, padrões, tendências e anomalias. Ferramentas e bibliotecas computacionais para construção de visualizações estáticas e interativas. Desenvolvimento de painéis interativos (dashboards) e visualização orientada à tomada de decisão. Comunicação visual e storytelling com dados. Princípios de acessibilidade, ética, transparência e prevenção de distorções na representação visual de informações. Aplicações práticas de visualização de dados em diferentes domínios."
+        }
+      ]
+    },
+    {
+      "nome": "Big Data",
+      "componentes": [
+        {
+          "id": "banco-de-dados-avancado",
+          "nome": "Banco de Dados Avançado",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "SQL Avançado. Aspectos Operacionais de Sistemas de Gerenciamento de Banco de Dados (Controle de Concorrência, Restrições de Integridade, Segurança e Recuperação após falhas). Lei Geral de Proteção de Dados (LPD). Bancos de Dados Distribuídos. Mineração de Dados (Data Mining). Recomendação de Conteúdos. Conceitos avançados de Banco de Dados e suas novas tecnologias."
+        },
+        {
+          "id": "big-data-e-processamento-distribuido",
+          "nome": "Big Data e Processamento Distribuído",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Engenharia de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de Big Data. Arquiteturas distribuídas. Sistemas de arquivos distribuídos. Hadoop e HDFS. MapReduce. Processamento em lote e em fluxo. Apache Spark. RDDs e DataFrames. Otimização de jobs distribuídos. Sistemas de mensageria. Kafka. Pipelines distribuídos. NoSQL e armazenamento escalável. Particionamento e replicação. Tolerância a falhas. Consistência e modelos CAP. Escalabilidade horizontal. Monitoramento e observabilidade em sistemas distribuídos. Boas práticas de processamento distribuído em larga escala."
+        },
+        {
+          "id": "etica-e-governanca-de-dados",
+          "nome": "Ética e Governança de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Ciência de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de ética em tecnologia. Princípios de privacidade. Proteção de dados pessoais. LGPD e legislações correlatas. Consentimento e bases legais. Governança de dados. Qualidade e ciclo de vida dos dados. Segurança da informação. Riscos e impactos sociais da IA. Viés algorítmico. Transparência e explicabilidade. Auditoria e conformidade. Responsabilidade digital. Boas práticas de gestão e uso ético de dados."
+        },
+        {
+          "id": "modelagem-conceitual-de-dados",
+          "nome": "Modelagem Conceitual de Dados",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos Básicos. Análise de Requisitos para Projeto Conceitual do Banco de Dados. Verificação do Projeto Conceitual do Banco de Dados. Estratégias para Especificação do Projeto Conceitual. Ferramentas de Modelagem de Dados. Ontologias e Modelos Conceituais de Banco de Dados. Projeto Conceitual de Data Warehouse. Tópicos Especiais. Projeto Prático."
+        },
+        {
+          "id": "topicos-especiais-em-banco-de-dados",
+          "nome": "Tópicos Especiais em Banco de Dados",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Estudo de técnicas avançadas em na área multidisciplinar de Banco de Dados permitindo ao aluno conhecer o estado da arte nesta área de pesquisa."
+        }
+      ]
+    },
+    {
+      "nome": "Mineração de Dados e Aprendizagem de Máquina",
+      "componentes": [
+        {
+          "id": "agentes-inteligentes",
+          "nome": "Agentes Inteligentes",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Inteligência Artificial"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de agentes inteligentes e sistemas autônomos. Conceitos, características, propriedades e classificação de agentes inteligentes. Agentes racionais, autonomia, percepção, representação de ambientes e mecanismos de atuação. Arquiteturas de agentes reativos, deliberativos, baseados em objetivos, utilidade e aprendizagem. Representação do conhecimento, raciocínio e mecanismos de tomada de decisão. Técnicas de busca, planejamento automatizado e execução de ações. Agentes baseados em regras, conhecimento e modelos de aprendizagem. Fundamentos de sistemas multiagentes: comunicação, coordenação, cooperação, negociação e resolução de conflitos. Agentes baseados em modelos de linguagem, utilização de ferramentas externas, memória, planejamento e execução de tarefas. Desenvolvimento de agentes inteligentes e sistemas multiagentes com ferramentas e ambientes computacionais. Avaliação de desempenho, confiabilidade, segurança, ética e responsabilidade em sistemas autônomos. Aplicações práticas de agentes inteligentes em diferentes domínios."
+        },
+        {
+          "id": "aprendizado-de-maquina-multimodal",
+          "nome": "Aprendizado de Máquina Multimodal",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Aprendizado Profundo"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos da Aprendizagem de Máquina Multimodal. Conceitos, características e desafios da integração de dados de diferentes modalidades. Tipos de dados multimodais, incluindo imagens, textos, áudios, vídeos, sinais e dados estruturados. Preparação, representação, extração de características, sincronização e alinhamento de dados multimodais. Técnicas de aprendizagem de representações unimodais, conjuntas e coordenadas. Estratégias de fusão multimodal: fusão antecipada, intermediária e tardia. Métodos e arquiteturas de Aprendizado de Máquina e Aprendizado Profundo aplicados à integração de modalidades. Mecanismos de atenção, atenção cruzada e arquiteturas baseadas em Transformers multimodais. Aprendizagem contrastiva e transferência de conhecimento entre modalidades. Avaliação de modelos multimodais, análise de contribuição das modalidades, robustez e tratamento de dados ausentes. Aspectos de interpretabilidade, vieses, ética e responsabilidade em sistemas multimodais. Ferramentas computacionais e aplicações práticas em diferentes domínios."
+        },
+        {
+          "id": "business-intelligence-e-sistemas-de-apoio-a-decisao",
+          "nome": "Business Intelligence e Sistemas de Apoio à Decisão",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Análise Exploratória de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de Business Intelligence (BI) e Sistemas de Apoio à Decisão (SAD). Conceitos, arquiteturas e aplicações de sistemas de inteligência de negócios. Processos de tomada de decisão orientada por dados e níveis de decisão organizacional. Integração, transformação e armazenamento de dados para análise, incluindo processos ETL/ELT, Data Warehouses, Data Marts e modelagem dimensional. Processamento analítico on-line (OLAP) e análise multidimensional. Indicadores de desempenho (KPIs), métricas e monitoramento de resultados. Fundamentos de análise descritiva, diagnóstica, preditiva e prescritiva no contexto de BI. Arquiteturas e componentes de Sistemas de Apoio à Decisão. Modelagem de cenários, análise de alternativas, simulação e análise de sensibilidade. Ferramentas e plataformas de Business Intelligence. Desenvolvimento de soluções de apoio à decisão baseadas em dados. Governança, qualidade, segurança, ética e responsabilidade na utilização de informações para a tomada de decisão. Aplicações práticas em diferentes domínios."
+        },
+        {
+          "id": "inteligencia-artificial-explicavel-xai",
+          "nome": "Inteligência Artificial Explicável (XAI)",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Aprendizado Profundo"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos da Inteligência Artificial Explicável (XAI). Conceitos de interpretabilidade, explicabilidade e transparência em sistemas inteligentes. Modelos intrinsecamente interpretáveis e modelos de caixa-preta. Taxonomias e abordagens de explicabilidade: métodos locais e globais, intrínsecos e pós-hoc, agnósticos e específicos ao modelo. Técnicas de interpretação e atribuição de importância de atributos, incluindo LIME, SHAP e métodos baseados em perturbação. Explicações contrafactuais e baseadas em exemplos. Métodos de explicabilidade aplicados a modelos de Aprendizado de Máquina e Aprendizado Profundo. Visualização e comunicação de explicações. Critérios e métricas para avaliação da qualidade, fidelidade, estabilidade e robustez das explicações. Relações entre explicabilidade, confiança, vieses algorítmicos, equidade, ética e responsabilidade em Inteligência Artificial. Ferramentas computacionais e aplicações práticas de XAI em diferentes domínios."
+        },
+        {
+          "id": "mineracao-de-processos",
+          "nome": "Mineração de Processos",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Banco de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de Mineração de Processos (Process Mining) e suas relações com Ciência de Dados, Mineração de Dados, Sistemas de Informação e Gestão de Processos de Negócio. Conceitos, características e aplicações da mineração de processos orientada por eventos. Registros de eventos (Event Logs): estrutura, atributos, extração, integração, preparação e qualidade dos dados. Representação e modelagem de processos por meio de grafos de fluxo, redes de Petri e notação BPMN. Métodos e algoritmos de descoberta automática de processos. Técnicas de verificação de conformidade entre modelos de referência e processos executados. Análise de variantes, desvios, frequência, desempenho e gargalos em processos. Métodos de aprimoramento e otimização de processos orientados por dados. Fundamentos de mineração de processos preditiva e análise de processos em execução. Ferramentas e bibliotecas computacionais de Mineração de Processos. Avaliação da qualidade dos modelos e dos resultados obtidos. Aspectos de privacidade, ética, transparência e responsabilidade na análise de processos. Aplicações práticas de Mineração de Processos em diferentes domínios."
+        },
+        {
+          "id": "recuperacao-da-informacao",
+          "nome": "Recuperação da Informação",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Aprendizado Supervisionado"
+          ],
+          "nucleo": null,
+          "ementa": "Avaliação em recuperação de Informação; Modelos clássicos de recuperação (Booleano, Vetorial e Probabilístico); Operações sobre texto, indexação e consultas (pré-processamento); Mineração de texto; Indexação de textos na Web; Web Search; Web Crawling; Algoritmos baseados em links"
+        },
+        {
+          "id": "sistemas-de-recomendacao",
+          "nome": "Sistemas de Recomendação",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II"
+          ],
+          "nucleo": null,
+          "ementa": "Função do Sistema de Recomendação. Coleta de Informações. Estratégias de Recomendação. Descoberta do Conhecimento: tipos de descoberta; classificação; agrupamento. Filtragem de informações; filtragem baseada em conteúdo; filtragem colaborativa; filtragem híbrida. Técnicas de Recomendação. Aplicação e avaliação. Sistemas de Recomendação e IHC. Processamento de Dados, Classificação, Análise de Cluster, Regras associativas de recomendação. Exemplos de Sistemas de Recomendação. Projeto."
+        },
+        {
+          "id": "topicos-especiais-em-inteligencia-artificial",
+          "nome": "Tópicos Especiais em Inteligência Artificial",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Estudo de técnicas avançadas em Inteligência Artificial permitindo ao aluno conhecer o estado da arte nesta área de pesquisa."
+        },
+        {
+          "id": "visao-computacional",
+          "nome": "Visão Computacional",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Introdução à visão computacional. Ferramentas de apoio. Segmentação. Rastreamento. Reconhecimento e classificação de Padrões em Imagens e Vídeos. Avaliação de desempenho de algoritmos de visão computacional. Seminário. Projeto"
+        }
+      ]
+    },
+    {
+      "nome": "Ciência, Tecnologia, Inovação e Empreendedorismo",
+      "componentes": [
+        {
+          "id": "empreendedorismo-i",
+          "nome": "Empreendedorismo I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Apresentar os principais conceitos sobre empreendedorismo destacando sua importância e contribuições. Apresentar o cenário do empreendedorismo e inovação no Brasil, suas características e suas perspectivas. Fazer uma introdução da inovação destacando seus principais tipos.Abordar a definição do problema, introduzir os conceitos de funil de Ideias, SCAMPER e outras. Apresentar o Design Thinking, a Matriz CSD, o Lean Canvas. Definir o MVP e o Pitch. Definir o que é uma startup. Apresentar o modelo de Plano de Negócios. Abordar o Investimento anjo, o ambientes de inovação, os tipos de fomento à inovação, o ecossistema de inovação, a tríplice-hélice e outros."
+        },
+        {
+          "id": "gestao-e-inovacao-em-ciencia-de-dados",
+          "nome": "Gestão e Inovação em Ciência de Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Fundamentos de gestão da inovação tecnológica. O papel estratégico dos dados nas organizações e a cultura orientada a dados (Data-Driven Organization). Ciclo de vida e metodologias de projetos de Ciência de Dados e Inteligência Artificial (CRISP-DM e abordagens ágeis). Gestão de produtos de dados (Data Product Management). Alfabetização de dados (Data Literacy) e liderança de equipes multidisciplinares. Modelos de negócios baseados em dados e inteligência artificial. Governança de dados, gestão de riscos e conformidade legal e ética. Definição de métricas de sucesso, KPIs e Retorno sobre o Investimento (ROI) em projetos de IA. Empreendedorismo e criação de startups orientadas a dados."
+        },
+        {
+          "id": "modelos-de-negocios-orientados-a-dados",
+          "nome": "Modelos de Negócios Orientados a Dados",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [
+            "Introdução à Ciência de Dados"
+          ],
+          "nucleo": null,
+          "ementa": "Fundamentos de modelos de negócios orientados a dados e sua relação com Ciência de Dados, transformação digital, inovação e empreendedorismo. Dados como ativos estratégicos e fontes de geração de valor. Conceitos, componentes e tipologias de modelos de negócios baseados em dados. Identificação de problemas, oportunidades, segmentos de clientes e propostas de valor fundamentadas em dados. Modelagem de negócios por meio de ferramentas e metodologias como Business Model Canvas e Value Proposition Canvas. Produtos e serviços orientados a dados, incluindo plataformas digitais, serviços analíticos, soluções baseadas em Inteligência Artificial e modelos Data-as-a-Service. Estratégias de monetização, compartilhamento e exploração econômica de dados e serviços analíticos. Validação de hipóteses de negócio, experimentação, prototipação e desenvolvimento de produtos mínimos viáveis. Métricas e indicadores de desempenho, aquisição, retenção, conversão e geração de valor. Análise de viabilidade técnica, econômica e operacional de soluções orientadas a dados. Ecossistemas de inovação, plataformas e parcerias estratégicas. Governança, privacidade, ética, segurança e aspectos legais da utilização de dados em modelos de negócios. Desenvolvimento e avaliação de propostas de negócios orientados a dados em diferentes setores."
+        },
+        {
+          "id": "transferencia-de-tecnologia-e-propriedade-intelectual",
+          "nome": "Transferência de Tecnologia e Propriedade Intelectual",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Conceitos e princípios da Propriedade Intelectual (PI). Direitos autorais e propriedade industrial. Legislação brasileira aplicada à tecnologia: proteção de software, patentes implementadas por programa de computador e proteção de bases de dados. Desafios da Propriedade Intelectual aplicados à Inteligência Artificial (obras geradas por IA e uso de dados protegidos). Licenciamento de software, contratos e modelos de código aberto (Open Source). O Marco Legal da Inovação no Brasil e o papel dos Núcleos de Inovação Tecnológica (NIT). Processos de Transferência de Tecnologia universidade-empresa. Proteção de ativos intangíveis, spin-offs acadêmicos e startups de base tecnológica."
+        }
+      ]
+    },
+    {
+      "nome": "Optativas Livres",
+      "componentes": [
+        {
+          "id": "computacao-verde-ti-verde",
+          "nome": "Computação Verde / TI Verde",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Introdução à Computação Verde e à sustentabilidade na Tecnologia da Informação e Comunicação (TIC). Pegada de carbono e impactos ambientais de infraestruturas computacionais e Data Centers. Eficiência energética em computação em nuvem e processamento de Big Data. Engenharia de Software Sustentável e o consumo energético de algoritmos. Green AI (IA Verde): sustentabilidade no treinamento, otimização e inferência de modelos de Inteligência Artificial e Aprendizado de Máquina. Gestão de lixo eletrônico (e-waste), obsolescência programada e economia circular. Métricas de sustentabilidade, Governança Ambiental, Social e Corporativa (ESG) aplicadas à TI e legislações vigentes."
+        },
+        {
+          "id": "educacao-das-relacoes-etnico-raciais",
+          "nome": "Educação das Relações Étnico-Raciais",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Formação das identidades brasileiras: elementos históricos. Relações sociais e étnico-raciais. África e Brasil, semelhanças e diferenças em suas formações. Interações Brasil-África na contemporaneidade. Preconceito, estereótipo, etnia, interculturalidade. A Educação indígena no Brasil, historicidade e perspectivas teórico-metodológicas. Ensino e aprendizagem na perspectiva da pluralidade cultural. Pluralidade étnica do Nordeste e de Pernambuco: especificidades e situação sócio-educacional. Multiculturalismo e Transculturalismo crítico."
+        },
+        {
+          "id": "lingua-brasileira-de-sinais-libras-l",
+          "nome": "Língua Brasileira de Sinais - Libras L",
+          "teorica": 45,
+          "pratica": 0,
+          "total": 45,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Fundamentos gramaticais da Língua Brasileira de Sinais - Libras. Relação entre Libras e cultura das comunidades surdas. Ensino básico da Libras. Legislação e políticas de inclusão."
+        },
+        {
+          "id": "paradigmas-de-linguagens-de-programacao-i",
+          "nome": "Paradigmas de Linguagens de Programação I",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II"
+          ],
+          "nucleo": null,
+          "ementa": "Introdução. Paradigmas de Linguagem de Programação. Conceitos das linguagens de programação. Programação Concorrente. Programação Funcional. Programação Lógica."
+        },
+        {
+          "id": "redes-de-computadores",
+          "nome": "Redes de Computadores",
+          "teorica": 30,
+          "pratica": 30,
+          "total": 60,
+          "preRequisitos": [
+            "Algoritmos e Estruturas de Dados II"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos básicos sobre as redes de computadores e a Internet; diferenças entre o modelo OSI e o modelo TCP/IP; modelo de camadas TCP/IP e seus protocolos; endereçamento de redes, roteamento e tópicos especiais em redes de computadores."
+        },
+        {
+          "id": "seguranca-de-informacao",
+          "nome": "Segurança de Informação",
+          "teorica": 45,
+          "pratica": 15,
+          "total": 60,
+          "preRequisitos": [],
+          "nucleo": null,
+          "ementa": "Apresentar os conceitos básicos de Segurança da Informação, com destaques para seus os seus pilares e criptografia moderna, seus fundamentos, cifras simétricas e assimétricas, RSA, autenticação, hash, assinaturas e certificados digitais. Auditoria de Sistemas de Informação: segurança lógica, segurança física, continuidade operacional, planos de contingência, controle de acesso, pontos de controle. Desenvolver a capacidade de reconhecimento de riscos e ameaças aos ativos de Tecnologia da Informação e apresentar propostas de medidas preventivas e corretivas para eliminar, corrigir ou defender os ativos contra ameaças. Despertar o aluno para a importância e o valor da informação como um ativo da organização ou do indivíduo."
+        },
+        {
+          "id": "teoria-da-computacao",
+          "nome": "Teoria da Computação",
+          "teorica": 60,
+          "pratica": 0,
+          "total": 60,
+          "preRequisitos": [
+            "Matemática Discreta I"
+          ],
+          "nucleo": null,
+          "ementa": "Conceitos Básicos. Alfabetos e Linguagens. Gramáticas. Autômatos Finitos; Linguagens Regulares. Linguagens Livres de Contexto; Autômato de Pilhas; Gramáticas Livre de Contexto Ambígua. Formas Normais. Linguagens Recursivamente Enumeráveis e Sensíveis ao Contexto. Hierarquia de Chomsky. Indecidibilidade."
+        }
+      ]
+    }
+  ]
+}

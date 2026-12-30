@@ -1,0 +1,35 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '~/layouts/PageLayout.astro';
+import { getPermalink } from '~/utils/permalinks';
+import { formatarData } from '~/utils/utils';
+
+const noticias = (await getCollection('noticias', ({ data }) => !data.rascunho)).sort(
+  (a, b) => b.data.data.valueOf() - a.data.data.valueOf()
+);
+---
+
+<PageLayout titulo="Notícias" resumo="Seleções, eventos e novidades do curso de Ciência de Dados.">
+  <ul class="moldura secao">
+    {
+      noticias.map(({ id, data }) => (
+        <li class="border-linha grid gap-x-8 border-t py-6 md:grid-cols-[14rem_1fr]">
+          <time class="text-suave" datetime={data.data.toISOString()}>
+            {formatarData(data.data)}
+          </time>
+          <div>
+            <h2 class="!text-xl">
+              <a
+                class="hover:text-borgonha underline decoration-1 underline-offset-4"
+                href={getPermalink(`/noticias/${id}`)}
+              >
+                {data.titulo}
+              </a>
+            </h2>
+            <p class="mt-2 max-w-[60ch]">{data.resumo}</p>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</PageLayout>

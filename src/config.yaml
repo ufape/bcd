@@ -1,0 +1,26 @@
+# `site` e `base` valem para o desenvolvimento local. No GitHub Actions eles são
+# substituídos por SITE_URL e BASE_PATH, informados pelo próprio GitHub Pages.
+site:
+  name: Ciência de Dados UFAPE
+  site: 'https://sftom.github.io'
+  base: '/bcd-ufape'
+  trailingSlash: true
+
+metadata:
+  title:
+    default: Ciência de Dados UFAPE
+    template: '%s | Ciência de Dados UFAPE'
+  description: 'Bacharelado em Ciência de Dados da UFAPE, em Garanhuns (PE): curso público, gratuito, presencial e à tarde, com 45 vagas por ano pelo SiSU.'
+  robots:
+    index: true
+    follow: true
+  openGraph:
+    site_name: Ciência de Dados UFAPE
+    type: website
+
+i18n:
+  language: pt-BR
+  textDirection: ltr
+
+ui:
+  theme: 'light:only'

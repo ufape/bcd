@@ -1,0 +1,7 @@
+dist
+node_modules
+.github
+.astro
+package-lock.json
+src/data/matriz.json
+LICENSE.md

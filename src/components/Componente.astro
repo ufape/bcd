@@ -1,0 +1,53 @@
+---
+interface Props {
+  componente: {
+    nome: string;
+    teorica: number;
+    pratica: number;
+    total: number;
+    preRequisitos: string[];
+    nucleo: string | null;
+    ementa: string | null;
+  };
+}
+const { componente: c } = Astro.props;
+const divisao = [c.teorica && `${c.teorica} h de teoria`, c.pratica && `${c.pratica} h de prática`]
+  .filter(Boolean)
+  .join(' e ');
+const temDetalhe = c.ementa || c.preRequisitos.length > 0;
+---
+
+{
+  temDetalhe ? (
+    <details class="abre border-linha border-t">
+      <summary class="hover:text-borgonha flex min-h-13 items-center gap-3 py-2.5">
+        <svg class="sinal text-borgonha shrink-0" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">
+          <path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" />
+        </svg>
+        <span class="flex-1 leading-snug font-bold">{c.nome}</span>
+        <span class="text-suave whitespace-nowrap tabular-nums">{c.total} h</span>
+      </summary>
+      <div class="max-w-[68ch] space-y-2 pb-5 pl-[1.65rem] text-base">
+        {divisao && (
+          <p class="text-suave">
+            {divisao}
+            {c.nucleo && `. ${c.nucleo.replace('Básico', 'básico').replace('Profissional', 'profissional')}`}.
+          </p>
+        )}
+        <p>
+          <strong>Pré-requisito:</strong> {c.preRequisitos.length ? c.preRequisitos.join('; ') : 'não há'}.
+        </p>
+        {c.ementa && (
+          <p>
+            <strong>Ementa:</strong> {c.ementa}
+          </p>
+        )}
+      </div>
+    </details>
+  ) : (
+    <div class="border-linha flex min-h-13 items-center gap-3 border-t py-2.5 pl-[1.65rem]">
+      <span class="flex-1 font-bold">{c.nome}</span>
+      <span class="text-suave tabular-nums">{c.total} h</span>
+    </div>
+  )
+}

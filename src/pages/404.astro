@@ -1,0 +1,14 @@
+---
+import Layout from '~/layouts/Layout.astro';
+import { getHomePermalink } from '~/utils/permalinks';
+---
+
+<Layout metadata={{ title: 'Página não encontrada', robots: { index: false } }}>
+  <section class="secao moldura">
+    <h1>Página não encontrada</h1>
+    <p class="mt-4 max-w-[50ch] text-lg">
+      O endereço pode ter mudado ou ter sido digitado com erro. Use o menu ou volte ao início.
+    </p>
+    <a href={getHomePermalink()} class="botao-borgonha mt-8">Ir para a página inicial</a>
+  </section>
+</Layout>

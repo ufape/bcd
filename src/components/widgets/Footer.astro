@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import brasao from '~/assets/images/brasao-ufape.png';
+import { menu, chamada } from '~/navigation';
+import { curso, links } from '~/data/curso';
+
+const externos = [
+  { text: 'Portal da UFAPE', href: links.ufape },
+  { text: 'SiSU na UFAPE', href: links.sisuUfape },
+  { text: 'Assistência estudantil', href: links.assistencia },
+  { text: 'Instagram', href: links.instagram },
+  { text: 'YouTube', href: links.youtube },
+];
+---
+
+<footer class="border-ardosia bg-nevoa border-t-4">
+  <div class="moldura grid gap-10 py-12 md:grid-cols-[1.4fr_1fr_1fr]">
+    <div class="flex gap-5">
+      <Image src={brasao} alt="Brasão da UFAPE" width={84} densities={[1, 2]} class="h-auto w-[84px] self-start" />
+      <div>
+        <p class="text-ardosia font-bold">{curso.nome}</p>
+        <p>Universidade Federal do Agreste de Pernambuco</p>
+        <address class="text-suave mt-3 text-base not-italic">{curso.endereco}</address>
+      </div>
+    </div>
+    <nav aria-label="Páginas do site">
+      <ul>
+        {
+          [...menu, chamada].map(({ text, href }) => (
+            <li>
+              <a href={href} class="hover:text-borgonha inline-flex min-h-9 items-center hover:underline">
+                {text}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    <nav aria-label="Links da UFAPE">
+      <ul>
+        {
+          externos.map(({ text, href }) => (
+            <li>
+              <a href={href} class="hover:text-borgonha inline-flex min-h-9 items-center hover:underline">
+                {text}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</footer>

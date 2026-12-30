@@ -1,0 +1,29 @@
+---
+import Layout from '~/layouts/Layout.astro';
+import Breadcrumbs from '~/components/common/Breadcrumbs.astro';
+import ArcosFundo from '~/components/ArcosFundo.astro';
+import type { MetaData } from '~/types';
+import { getHomePermalink } from '~/utils/permalinks';
+
+export interface Props {
+  titulo: string;
+  resumo?: string;
+  metadata?: MetaData;
+  trilha?: Array<{ text: string; href?: string }>;
+}
+
+const { titulo, resumo, metadata, trilha = [{ text: titulo }] } = Astro.props;
+---
+
+<Layout metadata={{ title: titulo, description: resumo, ...metadata }}>
+  <slot name="head" slot="head" />
+  <div class="bg-nevoa relative overflow-hidden">
+    <ArcosFundo />
+    <div class="moldura relative pt-6 pb-10 md:pb-14">
+      <Breadcrumbs items={[{ text: 'Início', href: getHomePermalink() }, ...trilha]} />
+      <h1 class="mt-8 max-w-[22ch] md:mt-10">{titulo}</h1>
+      {resumo && <p class="text-suave mt-4 max-w-[58ch] text-lg text-pretty md:text-xl">{resumo}</p>}
+    </div>
+  </div>
+  <slot />
+</Layout>

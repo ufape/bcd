@@ -1,0 +1,90 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import { links } from '~/data/curso';
+
+const apoio = [
+  { nome: 'Fica Ingressante', texto: 'auxílio financeiro e acompanhamento acadêmico para quem está chegando.' },
+  { nome: 'Permanecer', texto: 'auxílios mensais acadêmico, de alimentação e de transporte.' },
+  { nome: 'Vem Morar', texto: 'vaga na moradia estudantil e auxílio manutenção.' },
+  { nome: 'Conecta', texto: 'apoio para comprar equipamentos de informática.' },
+  { nome: 'Acolher', texto: 'auxílio emergencial, auxílio saúde e apoio para participar de eventos.' },
+  { nome: 'Bem Viver', texto: 'esporte, cultura e os auxílios Atleta e Artista.' },
+];
+---
+
+<PageLayout
+  titulo="Estrutura e apoio"
+  resumo="Onde você vai estudar e com quem pode contar para seguir no curso até a formatura."
+>
+  <section class="secao moldura">
+    <div class="prosa prosa-dupla">
+      <h2>Laboratórios de informática</h2>
+      <p>
+        O curso divide com Ciência da Computação as salas de aula e os laboratórios de informática. Os computadores têm
+        Windows e Linux. As salas são refrigeradas e têm televisão, quadro branco e projetor.
+      </p>
+      <h2>Espaços de pesquisa e inovação</h2>
+      <p>
+        No Laboratório Multidisciplinar de Tecnologias Sociais (LMTS), estudantes, professores e técnicos desenvolvem
+        soluções para a universidade e para serviços públicos. O BCC Coworking aproxima estudantes de empresas e
+        startups. A empresa júnior, Time JR, oferece prática de consultoria com supervisão de docentes.
+      </p>
+      <h2>Biblioteca Ariano Suassuna</h2>
+      <p>
+        A biblioteca tem 88 lugares para estudo, com cabines individuais, salas para grupos e salão de leitura. O acervo
+        pode ser consultado no <a href={links.biblioteca}>Pergamum</a>, e parte da bibliografia do curso está na coleção
+        digital Minha Biblioteca. Há um laboratório de acessibilidade que adapta materiais.
+      </p>
+      <h2>Internet no campus</h2>
+      <p>
+        O Wi-Fi da UFAPE faz parte da rede eduroam. Com o mesmo acesso, você se conecta em outras universidades e
+        centros de pesquisa do Brasil e do exterior que participam da rede.
+      </p>
+    </div>
+  </section>
+
+  <section class="secao bg-nevoa">
+    <div class="moldura">
+      <h2>Assistência estudantil</h2>
+      <p class="mt-4 max-w-[65ch]">
+        A Pró-Reitoria de Assistência Estudantil (PRAE) seleciona estudantes por edital, com análise socioeconômica. Têm
+        prioridade quem entrou por cotas, veio de escola pública ou tem renda familiar baixa. Estes são alguns dos
+        programas:
+      </p>
+      <dl class="mt-8 grid gap-x-14 md:grid-cols-2">
+        {
+          apoio.map(({ nome, texto }) => (
+            <div class="border-linha border-t py-4">
+              <dt class="text-ardosia text-lg font-bold">{nome}</dt>
+              <dd class="first-letter:uppercase">{texto}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="mt-6">
+        A PRAE também oferece serviço social e atendimento psicológico. <a class="elo" href={links.assistencia}
+          >Conheça os programas e os editais</a
+        >.
+      </p>
+    </div>
+  </section>
+
+  <section class="secao moldura">
+    <div class="prosa prosa-dupla">
+      <h2>Apoio para aprender</h2>
+      <p>
+        A <a href={links.orientacaoPedagogica}>Orientação Pedagógica</a> ajuda a organizar os estudos e o tempo. A Diretoria
+        de Acessibilidade (DACES) atende estudantes com deficiência, com adaptação de textos, empréstimo de tecnologias assistivas
+        e interpretação em Libras.
+      </p>
+      <h2>Além das aulas</h2>
+      <p>
+        Você pode participar de iniciação científica, monitoria, projetos de extensão e do Programa de Atividades de
+        Vivência Interdisciplinar (PAVI), que reúne estudantes de cursos diferentes. Depois de cumprir 20% da carga
+        horária, também é possível cursar até dois semestres em outra universidade, por convênio ou programa de
+        mobilidade.
+      </p>
+      <p>As regras completas estão no <a href={links.guiaDiscente}>Guia do Discente da UFAPE</a>.</p>
+    </div>
+  </section>
+</PageLayout>

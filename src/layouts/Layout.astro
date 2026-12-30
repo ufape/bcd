@@ -1,0 +1,45 @@
+---
+import '~/assets/styles/tailwind.css';
+
+import { Font } from 'astro:assets';
+import { I18N } from 'astrowind:config';
+
+import Favicons from '~/components/Favicons.astro';
+import Metadata from '~/components/common/Metadata.astro';
+import Header from '~/components/widgets/Header.astro';
+import Footer from '~/components/widgets/Footer.astro';
+import type { MetaData } from '~/types';
+import { getAsset } from '~/utils/permalinks';
+
+export interface Props {
+  metadata?: MetaData;
+}
+
+const { metadata = {} } = Astro.props;
+---
+
+<!doctype html>
+<html lang={I18N.language} dir={I18N.textDirection}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#393c47" />
+    <Font cssVariable="--font-fira" />
+    <Favicons />
+    <Metadata {...metadata} />
+    <link rel="sitemap" href={getAsset('/sitemap-index.xml')} />
+    <slot name="head" />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a
+      href="#conteudo"
+      class="bg-ouro text-ardosia-escura sr-only z-50 rounded px-4 py-3 font-bold focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+      >Pular para o conteúdo</a
+    >
+    <Header />
+    <main id="conteudo" class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
