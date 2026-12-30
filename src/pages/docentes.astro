@@ -20,15 +20,12 @@ const projetos = [
 ];
 ---
 
-<PageLayout
-  titulo="Docentes"
-  resumo="Professores da UFAPE que pesquisam e ensinam ciência de dados, inteligência artificial, banco de dados e estatística."
->
+<PageLayout titulo="Docentes" resumo="Conheça os professores que começam o curso com a primeira turma.">
   <section class="secao moldura">
-    <h2>Quem está na origem do curso</h2>
+    <h2>Quem começa o curso</h2>
     <p class="mt-4 max-w-[65ch]">
-      O projeto pedagógico destaca a atuação destes dez docentes. O corpo docente vai crescer com as vagas concedidas
-      pelo Programa Universidades Transformadoras.
+      Estes são os docentes que iniciam o curso. O corpo docente vai crescer com as vagas concedidas pelo Programa
+      Universidades Transformadoras.
     </p>
     <ul class="mt-10 grid gap-x-14 md:grid-cols-2">
       {
@@ -58,6 +55,7 @@ const projetos = [
   <section class="secao bg-nevoa">
     <div class="moldura">
       <h2>Pesquisa que virou aplicação</h2>
+      <p class="mt-4 max-w-[65ch]">Projetos da UFAPE citados no projeto pedagógico do curso.</p>
       <dl class="mt-8">
         {
           projetos.map(({ titulo, texto }) => (
