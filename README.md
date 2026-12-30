@@ -22,13 +22,13 @@ Requer Node.js 22.23.4 ou mais recente.
 
 ```bash
 npm ci
-npm run dev          # http://localhost:4321/bcd-ufape/
+npm run dev          # http://localhost:4321/bcd-site/
 npm run check        # tipos, lint e formatação
 npm run build
 npm run check:links  # links internos do site gerado
 ```
 
-O OneDrive tenta sincronizar os milhares de arquivos de `node_modules`, o que deixa tudo lento. Prefira clonar o repositório em uma pasta fora dele, como `C:\dev\bcd-ufape`.
+O OneDrive tenta sincronizar os milhares de arquivos de `node_modules`, o que deixa tudo lento. Prefira clonar o repositório em uma pasta fora dele, como `C:\dev\bcd-site`.
 
 ## Publicação (CI/CD)
 
@@ -45,7 +45,7 @@ O arquivo `.github/workflows/site.yml` faz tudo:
 3. Envie o código:
 
    ```bash
-   git remote add origin https://github.com/USUARIO/REPOSITORIO.git
+   git remote add origin https://github.com/ufape/bcd-site.git
    git push -u origin main
    ```
 

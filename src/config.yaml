@@ -2,8 +2,8 @@
 # substituídos por SITE_URL e BASE_PATH, informados pelo próprio GitHub Pages.
 site:
   name: Ciência de Dados UFAPE
-  site: 'https://sftom.github.io'
-  base: '/bcd-ufape'
+  site: 'https://ufape.github.io'
+  base: '/bcd-site'
   trailingSlash: true
 
 metadata:
